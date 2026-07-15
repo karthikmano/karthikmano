@@ -6,8 +6,8 @@
 
 📍 UK &nbsp;·&nbsp; 9+ years building products across healthcare, fintech & retail
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/karthikeyan-manoharan-27457212b/](https://www.linkedin.com/in/karthikeyan-manoharan-27457212b/))
+[![karthikmano1111@gmail.com](https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:karthikmano1111@gmail.com)
 
 </div>
 
@@ -50,44 +50,42 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
 ## 🏗️ What I've Built
-
+ 
 | Project | Description | Tech |
 |---------|-------------|------|
-| 💰 **Expense Management App** | Cross-platform expense app with bank feeds, subscriptions & SSO | React Native, Plaid, Chargebee, Azure AD B2C |
-| 🍽️ **NHS Catering EPOS** | Multi-tenant point-of-sale platform for hospital catering | NestJS, Prisma, Azure SQL |
+| 💰 **Terrapin** | Cross-platform expense management app with bank feeds, subscription billing & SSO | React Native/Expo, Plaid, Chargebee, Azure AD B2C |
+| 🏦 **Oodle Finance** | Fintech application *(add short description)* | *(add stack)* |
+| 🍽️ **NHS Catering EPOS** | Multi-tenant point-of-sale platform for hospital catering services | NestJS, Prisma, Azure SQL |
+| 🧾 **EPOS** | In-house electronic point-of-sale system with payment terminal, printer & barcode scanner integration | React Native, NestJS, PostgreSQL, Azure |
+| ⛴️ **PO Ferries App** | *(add short description)* | *(add stack)* |
 | 📱 **Offline-First Canteen PWA** | Progressive web app with full offline support | Next.js, Dexie.js, next-pwa |
-| 🖨️ **Hardware Integrations** | Label printer & barcode scanner integration on mobile | React Native, native modules |
-
+| 🖨️ **Hardware Integrations** | Label printer & barcode scanner integration on mobile devices | React Native, native modules |
+ 
 ---
-
-## 📈 Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true" />
-
-</div>
-
----
+ 
+## 🛠️ Tech Stack
+ 
+**Mobile & Frontend**
+`React Native` `Expo` `Next.js` `TypeScript`
+ 
+**Backend**
+`NestJS` `.NET C#` `Node.js`
+ 
+**Cloud & Infrastructure**
+`Azure DevOps` `Azure App Service` `Azure AD B2C` `Azure Service Bus`
+ 
+**Databases**
+`PostgreSQL` `Microsoft SQL Server` `Prisma`
+ 
+**Integrations**
+`Plaid` `Chargebee` `Dojo Payments` `ESC/POS & WebPRNT printers`
+ 
 
 <div align="center">
 
 *"Ship it, monitor it, improve it."*
 
-![Profile Views](https://komarek.vercel.app/api?username=YOUR_GITHUB_USERNAME)
+![Profile Views](https://karthik-mano-1111.vercel.app/)
 
 </div>
